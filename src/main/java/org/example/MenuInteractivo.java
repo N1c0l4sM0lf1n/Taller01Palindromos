@@ -24,7 +24,7 @@ public class MenuInteractivo {
         sc.close();
     }
     public static void mostrarMenu() {
-        System.out.println("\n■■ Menú Interactivo");
+        System.out.println("\nMenú Interactivo");
         System.out.println("1. Verificar si una frase es Revés-Derecho");
         System.out.println("2. Contar vocales en una frase");
         System.out.println("3. Encriptar una frase");
