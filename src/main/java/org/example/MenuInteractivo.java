@@ -1,10 +1,8 @@
 package org.example;
-
 import java.util.Locale;
 import java.util.Scanner;
 
 public class MenuInteractivo {
-
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in, "UTF-8");
 
@@ -25,7 +23,6 @@ public class MenuInteractivo {
         }
         sc.close();
     }
-
     public static void mostrarMenu() {
         System.out.println("\n■■ Menú Interactivo");
         System.out.println("1. Verificar si una frase es Revés-Derecho");
@@ -35,7 +32,6 @@ public class MenuInteractivo {
         System.out.println("5. Salir");
         System.out.print("Elige una opción (1-5): ");
     }
-
     public static boolean ejecutarOpcion(int opcion, Scanner sc) {
         switch (opcion) {
             case 1:
@@ -70,7 +66,6 @@ public class MenuInteractivo {
         }
         return true;
     }
-
     public static boolean esRevesDerecho(String texto) {
         if (texto == null) return false;
         String normalizado = texto.replaceAll("[^\\p{L}\\p{Nd}]+", "")
@@ -78,7 +73,6 @@ public class MenuInteractivo {
         StringBuilder sb = new StringBuilder(normalizado);
         return normalizado.equals(sb.reverse().toString());
     }
-
     public static String encriptar(String texto) {
         if (texto == null || contarVocales(texto) == 0) {
             return "Error: la frase no contiene vocales para encriptar.";
@@ -116,5 +110,4 @@ public class MenuInteractivo {
         }
         return cuenta;
     }
-
 }
